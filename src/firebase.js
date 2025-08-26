@@ -1,22 +1,30 @@
-
 import { initializeApp } from "firebase/app";
 import { getAnalytics } from "firebase/analytics";
-import {createUserWithEmailAndPassword,getAuth, signInWithEmailAndPassword, signOut}  from  "firebase/auth";
-import {addDoc ,getFirestore,collection} from "firebase/firestore";
+import { createUserWithEmailAndPassword, getAuth, signInWithEmailAndPassword, signOut } from "firebase/auth";
+import { addDoc, getFirestore, collection } from "firebase/firestore";
 import { toast } from "react-toastify";
 
 
 
-const firebaseConfig = {
+ const firebaseConfig = {
   apiKey: "AIzaSyAhf8r6NuUnM4uJl5AH0uOSoTpwWWsuKg4",
   authDomain: "netflix-clone-72a58.firebaseapp.com",
   projectId: "netflix-clone-72a58",
-  storageBucket: "netflix-clone-72a58.appspot.com",
+  storageBucket: "netflix-clone-72a58.firebasestorage.app",
   messagingSenderId: "796061423192",
   appId: "1:796061423192:web:b0559edf1e217d1df6dc2d",
   measurementId: "G-KQG5SYGCP7"
 };
 
+// const firebaseConfig = {
+//   apiKey: process.env.VITE_FIREBASE_API_KEY,
+//   authDomain: process.env.VITE_FIREBASE_AUTH_DOMAIN,
+//   projectId: process.env.VITE_FIREBASE_PROJECT_ID,
+//   storageBucket: process.env.VITE_FIREBASE_STORAGE_BUCKET,
+//   messagingSenderId: process.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+//   appId: process.env.VITE_FIREBASE_APP_ID,
+//   measurementId: process.env.VITE_FIREBASE_MEASUREMENT_ID
+// };
 // Initialize Firebase
 const app = initializeApp(firebaseConfig);
 const analytics = getAnalytics(app);
